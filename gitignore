@@ -1,0 +1,67 @@
+# Secrets and credentials — NEVER commit these
+*.env
+.env
+secrets/
+credentials/
+*.key
+*.pem
+config/secrets.json
+
+# Azure credentials
+azure_credentials.json
+service_principal.json
+
+# Databricks
+.databricks/
+databricks.yml.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Power BI
+*.pbix
+
+# Temp files
+tmp/
+temp/
+*.tmp
